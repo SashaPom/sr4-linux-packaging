@@ -1,0 +1,12 @@
+[Unit]
+Description=SR4 minute logger
+
+[Service]
+Type=simple
+User=nobody
+WorkingDirectory=/tmp
+ExecStart=/bin/sh /usr/local/libexec/sr4/write-log.sh
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
